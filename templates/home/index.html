@@ -1,0 +1,458 @@
+{% extends "layout.html" %}
+{% load static %}
+{% block title %}Rammerbot Eletricista{% endblock title %}
+
+
+{% block content %}
+ <!-- Preloader -->
+
+    {% comment %} <div id="loading">
+        <div id="loading-center">
+            <div id="loading-center-absolute">
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+                <div class="object"></div>
+            </div>
+        </div>
+    </div> {% endcomment %}
+
+    <!--End off Preloader -->
+
+<!-- Header -->
+        <header>
+            <!-- Top Navbar -->
+            <div class="top_nav">
+                <div class="container">
+                    <ul class="list-inline info">
+                        <li><a href="#"><span class="fa fa-phone"></span>+55 (65)990 69975 </a></li>
+                        <li><a href="#"><span class="fa fa-envelope"></span> rammer@rammerbot.com</a></li>
+                        <li><a href="#"><span class="fa fa-clock-o"></span> Segunda - domingo 24Hrs</a></li>
+                    </ul>
+                    {% comment %} <ul class="list-inline social_icon">
+                        <li><a href=""><span class="fa fa-facebook"></span></a></li>
+                        <li><a href=""><span class="fa fa-twitter"></span></a></li>
+                        <li><a href=""><span class="fa fa-behance"></span></a></li>
+                        <li><a href=""><span class="fa fa-dribbble"></span></a></li>
+                        <li><a href=""><span class="fa fa-linkedin"></span></a></li>
+                        <li><a href=""><span class="fa fa-youtube"></span></a></li>
+                    </ul>			 {% endcomment %}
+                </div>
+            </div><!-- Top Navbar end -->
+
+            <!-- Navbar -->
+            <nav class="navbar bootsnav">
+                <!-- Top Search -->
+                <div class="top-search">
+                    <div class="container">
+                        <div class="input-group">
+                            <span class="input-group-addon"><i class="fa fa-search"></i></span>
+                            <input type="text" class="form-control" placeholder="Search">
+                            <span class="input-group-addon close-search"><i class="fa fa-times"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <!-- Atribute Navigation -->
+                    <div class="attr-nav">
+                        <ul>
+                            <li class="search"><a href="#"><i class="fa fa-search"></i></a></li>
+                        </ul>
+                    </div>
+                    <!-- Header Navigation -->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <a class="navbar-brand" href=""><img class="logo" src="{%static 'images/logo.png' %}" alt=""></a>
+                    </div>
+                    <!-- Navigation -->
+                    <div class="collapse navbar-collapse" id="navbar-menu">
+                        <ul class="nav navbar-nav menu">
+                            <li><a href="">Inicio</a></li>                    
+                            <li><a href="#about">Sobre nós</a></li>
+                            <li><a href="#services">Serviços</a></li>
+                            <li><a href="#portfolio">Projetos</a></li>
+                            <li><a href="#contact_form">Contate-nos</a></li>
+                        </ul>
+                    </div>
+                </div>   
+            </nav><!-- Navbar end -->
+        </header><!-- Header end -->
+
+
+        <section id="home" class="home">
+            <!-- Carousel -->
+            <div id="carousel" class="carousel slide" data-ride="carousel">
+                <!-- Carousel-inner -->
+                <div class="carousel-inner" role="listbox">
+                    <div class="item active">
+                        <img src="{% static 'images/slider_img.jpg' %}" alt="Construction">
+                        <div class="overlay">
+                            <div class="carousel-caption">
+                                <h3>Somos Eletricistas Qualificados</h3>
+                                <h1>SERVIÇOS ELÉTRICOS INTEGRAIS</h1>
+                                <h1 class="second_heading">SOLUÇÕES CRIATIVAS E PROFISSIONAIS</h1>
+                                <p>Oferecemos projetos e instalações elétricas que combinam inovação, segurança e eficiência. Desde projetos residenciais até sistemas industriais, cada trabalho é planejado e executado sob os mais altos padrões de qualidade e normas vigentes. Especializamo-nos em transformar suas necessidades elétricas em soluções confiáveis, duráveis e seguras.</p>
+                                <a  class="btn know_btn" href="#contact_form">CONTATE-NOS</a>
+                                <a  class="btn know_btn" href="#portfolio">VER PROJETOS</a>
+                            </div>					
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="{% static 'images/slider_img2.jpg' %}" alt="Construction">
+                        <div class="overlay">
+                            <div class="carousel-caption">
+                                <h3>SERVIÇOS ELÉTRICOS E EMERGÊNCIAS 24/7</h3>
+                                <h1>CRIATIVOS EM SOLUÇÕES, PROFISSIONAIS EM AÇÃO</h1>
+                                <h1 class="second_heading">Garantia de serviço</h1>
+                                <p>Projetamos, instalamos e mantemos sistemas elétricos seguros e eficientes. E quando acontece um imprevisto, estamos prontos: serviço de emergência disponível 24 horas por dia, 7 dias por semana. Sua tranquilidade é o nosso compromisso.</p>
+                                <a  class="btn know_btn" href="#contact_form">CONTATE-NOS</a>
+                                <a  class="btn know_btn" href="#portfolio">VER PROJETOS</a>
+                            </div>					
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="{% static 'images/slider_img3.jpg' %}" alt="Construction">
+                        <div class="overlay">
+                            <div class="carousel-caption">
+                                <h3>Eletricidade segura, dia e noite</h3>
+                                <h1>Soluções elétricas </h1>
+                                <h1 class="second_heading">Especialistas em luz, sempre ligados</h1>
+                                <p>Oferecemos soluções elétricas completas para residências, comércios e indústrias. Desde iluminação eficiente e automação até energias renováveis e certificações, trabalhamos com precisão e profissionalismo para garantir que seu projeto elétrico seja confiável, moderno e sustentável.</p>
+                                <a  class="btn know_btn" href="#contact_form">CONTATE-NOS</a>
+                                <a  class="btn know_btn" href="#portfolio">VER PROJETOS</a>
+                            </div>					
+                        </div>
+                    </div>
+                </div><!-- Carousel-inner end -->
+
+                <!-- Controls -->
+                <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">
+                    <span class="fa fa-angle-left" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="#carousel" role="button" data-slide="next">
+                    <span class="fa fa-angle-right" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div><!-- Carousel end-->
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about">
+            <div class="container about_bg">
+                <div class="row">
+                    <div class="col-lg-7 col-md-6">
+                        <div class="about_content">
+                            <h2>Bem-vindos à Rammerbot Eletricista</h2>
+                            <h3>Onde a eletricidade encontra a confiança.</h3>
+                            <p>Somos mais do que eletricistas; somos seu aliado em cada conexão, em cada projeto, em cada emergência.</p>
+                            <p>Com anos de experiência e um compromisso inabalável com a segurança e a qualidade, iluminamos lares, energizamos negócios e oferecemos soluções elétricas que perduram no tempo.</p>
+                            <br>
+                            <p>Obrigado por confiar em nós.</p>
+                            <a  class="btn know_btn">know more</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-lg-offset-1">
+                        <div class="about_banner">
+                            <img src="{% static 'images/man.png' %}" alt="" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- About end -->
+
+        <!-- Why us -->
+        <section id="why_us">
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-md-8 col-md-offset-2">
+                        <div class="head_title">
+                            <h2>¿Por que nos escolher?</h2>
+                            <p>Porque, para nós, a eletricidade não é apenas um trabalho: é um compromisso com a sua segurança, sua tranquilidade e sua satisfação. Combinamos experiência certificada com um serviço humano e próximo, estando disponíveis 24/7 para quando você mais precisar. Aqui, cada conexão conta.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="why_us_item">
+                            <span class="fa fa-shield"></span>
+                            <h4>QUALIDADE GARANTIDA</h4>
+                            <p>Utilizamos materiais de primeira linha e seguimos protocolos de segurança IRAM/AEA. Qualidade que se mede em anos de funcionamento sem falhas.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="why_us_item">
+                            <span class="fa fa-clock-o"></span>
+                            <h4>SEMPRE NO PRAZO</h4>
+                            <p>Pontualidade no serviço e na entrega. Planejamos cada intervenção para minimizar incômodos e maximizar a eficiência, respeitando sua agenda.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="why_us_item">
+                            <span class="fa fa-heartbeat"></span>
+                            <h4>SOMOS APAIXONADOS</h4>
+                            <p>Inovamos em cada projeto. Da automação às energias renováveis, nos entusiasma levar a eletricidade para o próximo nível na sua casa ou negócio.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="why_us_item">
+                            <span class="fa fa-briefcase"></span>
+                            <h4>SERVIÇOS PROFISSIONAIS</h4>
+                            <p>Serviços elétricos integrais: projeto, instalação, manutenção e auditorias. Profissionais equipados e capacitados para qualquer desafio elétrico.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- Why us end -->
+
+        <!-- Services -->
+        <section id="services">
+            <div class="container">
+                <h2>Nossos serviços</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="service_item">
+                            <img src="{% static 'images/service_img1.jpg' %}" alt="Our Services" />
+                            <h3>🔌 REDES ELÉTRICAS E CABOS</h3>
+                            <p>Obra nova ou reforma? Instalação profissional de cabos, conduítes, tomadas, interruptores e pontos de luz. Tudo conforme as normas, tudo com garantia.</p>
+                            <a href="#contact_form" class="btn know_btn">PEDIR ORÇAMENTO</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="service_item">
+                            <img src="{% static 'images/service_img2.jpg'%}" alt="Our Services" />
+                            <h3>⚡ PAINÉIS E DISTRIBUIÇÃO ELÉTRICA</h3>
+                            <p>Problemas com quedas de energia frequentes? Instalamos quadros novos com proteções adequadas e organização dos circuitos. Segurança desde o centro da sua instalação.</p>
+                            <a href="#contact_form" class="btn know_btn">SOLICITAR DIAGNÓSTICO</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="service_item">
+                            <img src="{% static 'images/service_img3.jpg' %}" alt="Our Services" />
+                            <h3>📹 CÂMERAS DE SEGURANÇA INTEGRADAS</h3>
+                            <p>Monitore pelo seu celular. Instalação completa de sistemas CCTV, alarmas e controles de acesso, com alimentação elétrica segura e backup de energia.</p>
+                            <a href="#contact_form" class="btn know_btn">CONHECER SISTEMAS</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!-- Services end -->
+
+        <!-- Portfolio -->
+        <section id="portfolio">
+            <div class="container portfolio_area text-center">
+                <h2>PROJETOS EXECUTADOS COM EXCELÊNCIA</h2>
+                <p>Cada trabalho elétrico que realizamos é respaldado por anos de experiência, normas vigentes e um rigoroso controle de qualidade. Desde o projeto inicial até a entrada em operação, garantimos instalações seguras, eficientes e certificadas. A eletricidade é a nossa especialidade, e a sua satisfação, a nossa meta.</p>
+
+                <div id="filters">
+                    <button class="button is-checked" data-filter="*">VER TODOS</button>
+                    <button class="button" data-filter=".electric">CABEAMENTO ESTRUTURADO</button>
+                    <button class="button" data-filter=".solar">PAINÉIS ELÉTRICOS</button>
+                    <button class="button" data-filter=".cameras">CÂMERAS E SEGURANÇA</button>
+                    <button class="button" data-filter=".emergency">EMERGÊNCIAS 24/7</button>
+                </div>
+                <!-- Portfolio grid -->
+                 
+                <div class="grid">
+                    <div class="grid-sizer"></div>
+                    {% for project in projects %}
+                    <div class="grid-item {{project.tag}}">
+                        <div class="portfolio-image-container">
+                            <img src="{{project.image.url}}" alt="{{project.title}}" class="portfolio-img">
+                        </div>
+                        <div class="portfolio_hover_area">
+                            <a class="fancybox" href="{{project.image.url}}" data-fancybox-group="gallery" title="{{project.title}}">
+                                <span class="fa fa-search"></span>
+                            </a>
+                        </div>   
+                    </div>
+                    {% endfor %}
+                </div><!-- Portfolio grid end -->
+            </div>
+        </section><!-- Portfolio end -->
+
+        <!-- Testimonial -->
+        <section id="testimonial">
+            <div class="container text-center testimonial_area">
+                <h2>Clientes satisfeitos, eletricidade confiável</h2>
+                <p>A melhor garantia não está no papel, mas na experiência de quem já trabalhou conosco. Leia o que dizem e conheça o serviço elétrico que faz a diferença.</p>
+
+                <div class="row">
+                    {% for review in reviews %}
+                    <div class="col-md-4">
+                        <div class="testimonial_item">
+                            <div class="testimonial_content text-left">
+                                <p>{{review.content}}</p>
+                            </div>
+                            <img src="{{review.image.url}}" alt="Testimonial" />
+                            <p class="worker_name">{{review.name}}</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section><!-- Testimonial end -->
+
+        <!-- Contact form -->
+<section id="contact_form">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Você tem alguma pergunta?</h2>
+                <h2 class="second_heading">Entre em contato gratuitamente conosco!</h2>
+            </div>
+            
+            <div class="col-md-6">
+                <form method="post" action="{% url 'home:home' %}" class="text-right">
+                    {% csrf_token %}
+                    
+                    <!-- Mensajes de éxito/error -->
+                    {% if messages %}
+                    <div class="alert alert-success" role="alert">
+                        {% for message in messages %}
+                        {{ message }}
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                    
+                    <!-- Campos del formulario -->
+                    <div class="form-group">
+                        {{ form.name }}
+                        {% if form.name.errors %}
+                        <div class="text-danger">{{ form.name.errors }}</div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="form-group">
+                        {{ form.email }}
+                        {% if form.email.errors %}
+                        <div class="text-danger">{{ form.email.errors }}</div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="form-group">
+                        {{ form.phone }}
+                        {% if form.phone.errors %}
+                        <div class="text-danger">{{ form.phone.errors }}</div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="form-group">
+                        {{ form.message }}
+                        {% if form.message.errors %}
+                        <div class="text-danger">{{ form.message.errors }}</div>
+                        {% endif %}
+                    </div>
+                    
+                    <button type="submit" class="btn submit_btn">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section><!-- Contact form end -->
+
+        <!-- Footer -->
+        <footer>
+            <!-- Footer top -->
+            <div class="container footer_top">
+                <div class="row">
+                    <div class="col-lg-4 col-sm-7">
+                        <div class="footer_item">
+                            <h4>Quem Somos</h4>
+                            <img class="logo" src="{% static 'images/logo.png' %}" alt="Construction" />
+                            <p>Somos uma equipe de eletricistas certificados especializados em projeto, instalação e manutenção de sistemas elétricos residenciais, comerciais e industriais. Nossa abordagem é baseada na precisão técnica, no cumprimento das normas e no uso de materiais de primeira qualidade.</p>
+                            <br>
+                            <p>Oferecemos soluções integrais: desde projetos turnkey e automação até energias renováveis e resposta imediata em emergências. Aqui, cada conexão conta.</p>
+                            {% comment %} <ul class="list-inline footer_social_icon">
+                                <li><a href=""><span class="fa fa-facebook"></span></a></li>
+                                <li><a href=""><span class="fa fa-twitter"></span></a></li>
+                                <li><a href=""><span class="fa fa-youtube"></span></a></li>
+                                <li><a href=""><span class="fa fa-google-plus"></span></a></li>
+                                <li><a href=""><span class="fa fa-linkedin"></span></a></li>
+                            </ul> {% endcomment %}
+                        </div>
+                    </div>
+                    {% comment %} <div class="col-lg-2 col-sm-5">
+                        <div class="footer_item">
+                            <h4>Explore link</h4>
+                            <ul class="list-unstyled footer_menu">
+                                <li><a href=""><span class="fa fa-play"></span> Our services</a>
+                                <li><a href=""><span class="fa fa-play"></span> Meet our team</a>
+                                <li><a href=""><span class="fa fa-play"></span> Forum</a>
+                                <li><a href=""><span class="fa fa-play"></span> Help center</a>
+                                <li><a href=""><span class="fa fa-play"></span> Contact Cekas</a>
+                                <li><a href=""><span class="fa fa-play"></span> Privacy Policy</a>
+                                <li><a href=""><span class="fa fa-play"></span> Cekas terms</a>
+                                <li><a href=""><span class="fa fa-play"></span> Site map</a>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-7">
+                        <div class="footer_item">
+                            <h4>Latest post</h4>
+                            <ul class="list-unstyled post">
+                                <li><a href=""><span class="date">20 <small>AUG</small></span>  Luptatum omittantur duo ne mpetus indoctum</a></li>
+                                <li><a href=""><span class="date">20 <small>AUG</small></span>  Luptatum omittantur duo ne mpetus indoctum</a></li>
+                                <li><a href=""><span class="date">20 <small>AUG</small></span>  Luptatum omittantur duo ne mpetus indoctum</a></li>
+                                <li><a href=""><span class="date">20 <small>AUG</small></span>  Luptatum omittantur duo ne mpetus indoctum</a></li>
+                            </ul>
+                        </div>
+                    </div> {% endcomment %}
+                    <div class="col-lg-3 col-sm-5">
+                        <div class="footer_item">
+                            <h4>Contate-nos</h4>
+                            <ul class="list-unstyled footer_contact">
+                                <li><a href=""><span class="fa fa-map-marker"></span> Cuiaba, Mato Grosso Brasil</a></li>
+                                <li><a href=""><span class="fa fa-envelope"></span> rammer@rammerbot.com</a></li>
+                                <li><a href=""><span class="fa fa-mobile"></span><p>+55 (65) 990 69975 </p></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-video">
+                        <video src="{% static 'videos/tablero.mp4' %}" controls autoplay muted loop playsinline class="footer-video-player">
+                            Tu navegador no soporta videos.
+                        </video>
+                    </div>
+                </div>
+            </div><!-- Footer top end -->
+            <!-- Footer bottom -->
+            <div class="footer_bottom text-center">
+                <p class="wow fadeInRight">
+                    Made with 
+                    <i class="fa fa-heart"></i>
+                    by 
+                    <a target="_blank" href="http://rammerbot.com">RammerBot</a> 
+                    2016. All Rights Reserved
+                </p>
+            </div><!-- Footer bottom end -->
+        </footer><!-- Footer end -->
+
+        <!-- JavaScript -->
+        <script src="{% static 'js/jquery-1.12.1.min.js' %}"></script>
+        <script src="{% static 'js/bootstrap.min.js' %}"></script>
+
+        <!-- Bootsnav js -->
+        <script src="{% static 'js/bootsnav.js' %}"></script>
+
+        <!-- JS Implementing Plugins -->
+        <script src="{% static 'js/isotope.js' %}"></script>
+        <script src="{% static 'js/isotope-active.js' %}"></script>
+        <script src="{% static 'js/jquery.fancybox.js?v=2.1.5' %}"></script>
+
+        <script src="{% static 'js/jquery.scrollUp.min.js' %}"></script>
+
+        <script src="{% static 'js/main.js' %}"></script>
+
+{% endblock content %}
